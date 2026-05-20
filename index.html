@@ -37,11 +37,14 @@
     <div class="row">
         <a class="service" x-bind:href="'sip:erica.talking@ivr.vc'" :class="IT support">
           <div class="avatar"></div>
-          <label x-text="service.name"></label>
+          <label x-text="'IT support'"></label>
+        </a>
+        <a class="service" @click="page = 'map'" :class="map">
+          <div class="avatar"></div>
+          <label x-text="'MAP'"></label>
         </a>
         <button class="map" @click="page = 'map'">Map</button>
     </div>
-    <button @click="page = 'home'" class="back">Back</button>
   </div>
 
    <main x-show="page === 'map'">
