@@ -13,9 +13,9 @@ function setup() {
         this.dialNumber = params.get('number');
       }
       this.services = [
-        { url: this.dialNumber, name: 'Loan' },
-        { url: this.dialNumber, name: 'Advice' },
-        { url: this.dialNumber, name: 'Credit' },
+        { url: this.dialNumber, name: 'IT support' },
+        { url: this.dialNumber, name: 'Site map' },
+        { url: this.dialNumber, name: 'Amenities' },
       ];
     },
     get page() {
