@@ -35,15 +35,32 @@
   <div class="service" x-show="page === 'service'">
     <h2>Choose Your Service</h2>
     <div class="row">
-      <template x-for="service in services">
-        <a class="service" x-bind:href="'sip:'+ service.url" :class="service.name">
+        <a class="service" x-bind:href="'sip:erica.talking@ivr.vc'" :class="IT support">
           <div class="avatar"></div>
           <label x-text="service.name"></label>
         </a>
-      </template>
+        <button class="map" @click="page = 'map'">Map</button>
     </div>
     <button @click="page = 'home'" class="back">Back</button>
   </div>
+
+   <main x-show="page === 'map'">
+    <h1>Area map</h1>
+    <iframe
+      :src="mapUrl"
+      width="600"
+      height="450"
+      style="border:0;"
+      allowfullscreen=""
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"
+    ></iframe>
+
+    <div class="action">
+      <button @click="home()">Back</button>
+    </div>
+  </main>
+
 </body>
 
 </html>
